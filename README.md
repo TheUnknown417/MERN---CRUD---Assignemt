@@ -46,8 +46,6 @@ The app runs on Vite's default port (`5173`).
 - `PUT /api/students/:id` – Update a student.
 - `DELETE /api/students/:id` – Delete a student.
 
-## Submission Details
-- GitHub Repository Link: _add link here_
-- Screenshots: _add screenshots here_
+
 
 
